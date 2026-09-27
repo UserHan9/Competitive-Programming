@@ -2,10 +2,20 @@
 for i in range(5):
     print(i)
 
-    i = 0
+    i = 0 # -> increase looping
     while i < 5:
         print(i);
         i+=1
+
+
+    count = 10 # --> decerease looping
+    while count > 0:
+        print(count);
+        count -= 1
+
+    nilai = [70, 85, 90, 60, 75] # --. list and looping
+    for i in nilai:
+        print(nilai)
 
 
 ##List array
