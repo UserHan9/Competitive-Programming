@@ -9,3 +9,15 @@ for x in array:
                                   # each iteration want to add x to the running total and is always the last element of the list.
                                   # prefix[-1] + x -> previous total + new element
     print(prefix)
+
+
+
+
+array1 = [3, 1, 4, 2, 5]
+n = len(array1)
+
+prefix = [0] * (n + 1)
+for i in range(n):
+    prefix[i + 1] = prefix[i] + array1[i]
+
+print(prefix)  # [0, 3, 4, 8, 10, 15]
