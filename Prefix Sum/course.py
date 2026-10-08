@@ -21,3 +21,9 @@ for i in range(n):
     prefix[i + 1] = prefix[i] + array1[i]
 
 print(prefix)  # [0, 3, 4, 8, 10, 15]
+
+
+
+
+
+

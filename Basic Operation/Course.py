@@ -40,4 +40,6 @@ print(rata)
 
 
 
+
+
     
