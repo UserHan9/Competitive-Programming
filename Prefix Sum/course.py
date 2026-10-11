@@ -22,3 +22,32 @@ for i in range(n):
 
 print(prefix)  # [0, 3, 4, 8, 10, 15]
 
+
+
+
+def range_sum(prefix,l,r):
+    return prefix[r + 1] - prefix[l]
+
+A = [2, 7, 1, 8, 2, 8]
+prefix = [0]
+for x in A:
+    prefix.append(prefix[-1] + x)
+
+print(range_sum(prefix, 0, 5))  
+print(range_sum(prefix, 3, 3))  
+print(range_sum(prefix, 1, 4))  
+
+B = [1, 2, 3, 4, 5, 6]
+k = 3
+n = len(B)
+
+prefix = [0]
+for x in B:
+    prefix.append(prefix[-1] + x)
+
+best = 0
+for i in range(n - k + 1):
+    total = prefix[i + k] - prefix[i]
+    best = max(best, total)
+
+print(best)  
