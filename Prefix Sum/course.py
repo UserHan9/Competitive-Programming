@@ -13,17 +13,12 @@ for x in array:
 
 
 
-# array1 = [3, 1, 4, 2, 5]
-# n = len(array1)
+array1 = [3, 1, 4, 2, 5]
+n = len(array1)
 
-# prefix = [0] * (n + 1)
-# for i in range(n):
-#     prefix[i + 1] = prefix[i] + array1[i]
+prefix = [0] * (n + 1)
+for i in range(n):
+    prefix[i + 1] = prefix[i] + array1[i]
 
-# print(prefix)  # [0, 3, 4, 8, 10, 15]
-
-
-
-
-
+print(prefix)  # [0, 3, 4, 8, 10, 15]
 
