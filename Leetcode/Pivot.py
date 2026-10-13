@@ -17,3 +17,36 @@ class Solution(object):
         
         return -1 ## This is aligned with for, so it only runs after the loop finishes without finding a pivot. That means no index satisfies the condition, so we return -1.
         
+
+#################################################################### EXERCISEE ####################################################################
+
+
+
+# Given an array `nums` and a target number, find the first index where the number is found. If it is not found, return -1.
+# return -1
+
+class Solution(object):
+    def findTarget(self, nums, target):
+        for i, x in enumerate(nums):
+            if x == target:
+                return i
+
+        return -1
+
+
+sol = Solution()
+print(sol.findTarget([4, 2, 7, 2, 9], 7))
+
+
+
+# Given an array. For each index, calculate the number of elements to the left and to the right of that element.
+
+nums = [2, 4, 1, 5] #rightsum[0] = 4 + 1 + 5 = 10
+total = sum(nums)
+leftsum = 0
+
+for i, x in enumerate(nums):
+    rightsum = total - leftsum - x 
+
+    print(i, leftsum, rightsum)
+    leftsum += x
